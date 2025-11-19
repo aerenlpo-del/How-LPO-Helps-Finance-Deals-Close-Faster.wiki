@@ -14,7 +14,7 @@ Finance deals touch on the theme of going over lots of documents - derived from 
 
 This, in turn, takes away the manual parts of the job completely and speeds up the whole due diligence matter, thus, it is they who carry that great burden to move deals ahead significantly.
 
-## 2. Streamlined Contract Drafting & Negotiation Support
+##  2. Streamlined Contract Drafting & Negotiation Support
 
 Among the issues that create the most significant stoppages in the way of finance deals reaching the finishing line is contract work. LPO teams come to the rescue by the process of preparation, inspection, and polishing:
 
@@ -60,7 +60,7 @@ Financial firms may see the deal volume skyrocketing suddenly, e.g., M&A seasons
 
 The ability to switch back and forth is often a most vital factor in explaining how they were able to seal the deal in such a short time.
 
-## ## 5. Improved Accuracy & Reduced Risk
+##  5. Improved Accuracy & Reduced Risk
 
 If financial documents happen to contain errors, then the whole deal is in danger of being scrapped, the company of getting compliance issues, and even losing money. LPO providers implement several types of review processes along with technology-driven checks that make sure:
 
